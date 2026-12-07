@@ -79,7 +79,7 @@ export const projects = [
       'Collaborated on a campus app for NKU built during the 2026 NKU Community Hackathon, and awarded first place. The project combines campus navigation, parking and rec availability, event discovery, and admin tooling into a single applications. ',
     technologies: ['Leaflet', 'Tailwind CSS', 'React with JavaScript', 'MongoDB', 'Node & Express', 'OpenStreetMap'],
     repositoryLabel: 'Check it out',
-    link: 'https://pbierley.github.io/NKU-Community-Hackathon/',
+    link: 'https://nku.engagementlive.com/',
     imageLink: engagementLiveImage
     
   },
